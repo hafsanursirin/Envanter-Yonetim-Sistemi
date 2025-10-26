@@ -1,0 +1,8 @@
+C:\Users\iibra\source\repos\Envanter1\Envanter1\x64\Debug\Envanter1.vcxproj.AssemblyReference.cache
+C:\Users\iibra\source\repos\Envanter1\Envanter1\x64\Debug\Envanter1.Form1.resources
+C:\Users\iibra\source\repos\Envanter1\Envanter1\x64\Debug\Envanter1.vcxproj.GenerateResource.cache
+C:\Users\iibra\source\repos\Envanter1\Envanter1\x64\Debug\Envanter1.vcxproj.Up2Date
+C:\Users\Hafsanur\Downloads\EnvanterProject (1)\EnvanterProject\Envanter1\x64\Debug\Envanter1.vcxproj.AssemblyReference.cache
+C:\Users\Hafsanur\Downloads\EnvanterProject (1)\EnvanterProject\Envanter1\x64\Debug\Envanter1.Form1.resources
+C:\Users\Hafsanur\Downloads\EnvanterProject (1)\EnvanterProject\Envanter1\x64\Debug\Envanter1.vcxproj.GenerateResource.cache
+C:\Users\Hafsanur\Downloads\EnvanterProject (1)\EnvanterProject\Envanter1\x64\Debug\Envanter1.vcxproj.Up2Date

@@ -1,0 +1,25 @@
+# Visual Studio / C++ Projeleri için temel .gitignore
+*.aps
+*.bsc
+*.log
+*.ncb
+*.pdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.suo
+*.tlog
+*.idb
+*.obj
+*.o
+*.ipch/
+_UpgradeLog/
+/bin/
+/obj/
+/Debug/
+/Release/
+/x64/
+/ARM/
+/ARM64/
+*.[Ss]ource.[Bb]inding
